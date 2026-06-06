@@ -52,7 +52,7 @@ show as * * * Request timed out. Disable your firewall temporarily
 if you see all timeouts.
 
 ## Sample Output
-==================================================
+
 Traceroute to: 8.8.8.8
 Traceroute to 8.8.8.8, max hops: 30
 1   rtt=3 ms    100.110.92.1
